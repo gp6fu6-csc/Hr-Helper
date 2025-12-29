@@ -1,0 +1,5 @@
+{
+  "name": "HR 抽籤與分組小助手 Pro",
+  "description": "專業的 HR 輔助工具，支援 CSV 上傳與名單管理，提供動畫抽籤功能（可設定重複中獎）以及自動化分組視覺化呈現。",
+  "requestFramePermissions": []
+}
